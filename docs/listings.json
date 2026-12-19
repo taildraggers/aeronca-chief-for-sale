@@ -1,7 +1,7 @@
 {
  "version": 1,
  "page_title": "Other Aeronca Chief Ads on the Web",
- "updated": "2026-12-18T17:56:36+00:00",
+ "updated": "2026-12-19T17:24:38+00:00",
  "count": 3,
  "disclaimer": "External listings are provided for informational purposes. Taildraggers.com is not affiliated with or endorsed by the originating listing sites. Listing information remains the responsibility of the original publisher. Clicking an external listing will take you to the source website.",
  "search_heading": "Search More Aeronca Chief Listings",
@@ -22,6 +22,16 @@
  ],
  "listings": [
   {
+   "title": "Aeronca Chief",
+   "url": "https://www.barnstormers.com/classified-2074643-Aeronca-Chief.html",
+   "price": "$18,000",
+   "price_value": 18000,
+   "location": "St Joseph, MO",
+   "date_posted": "December 19, 2026",
+   "date": "2026-12-19",
+   "site": "Barnstormers.com"
+  },
+  {
    "title": "1946 Aeronca Chief",
    "url": "https://www.barnstormers.com/classified-2083406-1946-Aeronca-Chief.html",
    "price": "$29,000",
@@ -39,16 +49,6 @@
    "location": "Cedar Hill, TN",
    "date_posted": "November 24, 2026",
    "date": "2026-11-24",
-   "site": "Barnstormers.com"
-  },
-  {
-   "title": "Aeronca Chief",
-   "url": "https://www.barnstormers.com/classified-2074643-Aeronca-Chief.html",
-   "price": "$18,000",
-   "price_value": 18000,
-   "location": "St Joseph, MO",
-   "date_posted": "November 19, 2026",
-   "date": "2026-11-19",
    "site": "Barnstormers.com"
   }
  ]
